@@ -1,0 +1,25 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.example.mytimetable'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.example.mytimetable'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+    dependencies {
+        implementation 'androidx.core:core:1.15.0'
+
+        // Room Database - lưu lịch học offline
+        implementation 'androidx.room:room-runtime:2.6.1'
+
+        // Hỗ trợ Java Annotation Processor
+        annotationProcessor 'androidx.room:room-compiler:2.6.1'
+
+        // Google ML Kit Text Recognition (chạy 100% offline trên thiết bị)
+        implementation 'com.google.mlkit:text-recognition:16.0.1'
+    }
+}
